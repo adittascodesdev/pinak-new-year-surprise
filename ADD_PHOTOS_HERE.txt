@@ -1,0 +1,1 @@
+Put your own photos in this folder, then update the photos array in index.html.
